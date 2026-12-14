@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nagisumi Messages</string>
+    <string name="compose_title">New text message</string>
+    <string name="compose_hint">Draft a text here, then review and send it in your messaging app.</string>
+    <string name="recipient_label">Phone number</string>
+    <string name="recipient_invalid">Enter one regular phone number, with an optional country code.</string>
+    <string name="message_label">Message</string>
+    <string name="message_too_long">Shorten this draft to 10,000 characters or fewer.</string>
+    <string name="open_messaging">Open messaging app</string>
+    <string name="clear_draft">Clear draft</string>
+    <string name="no_messaging_app">No messaging app could open this draft.</string>
+    <string name="privacy_hint">Nagisumi does not save drafts. The other app may keep its own copy.</string>
+    <string name="about_title">About Nagisumi Messages</string>
+    <string name="about_text">An open-source SMS composer for the Nagisumi family. It does not read your inbox, ask for access to contacts, or send texts on its own.</string>
+    <string name="about_license">Design by Pourya FA and Nagisumi contributors. GPL-3.0-or-later.</string>
+</resources>
